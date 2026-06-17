@@ -1,5 +1,6 @@
 function calculate(a: number, b: number, operator: string): number | string {
   //Start Coding Here
+  return operator === "add" ? a + b : operator === "multiply" ? a * b : operator === "divide" ? a / b : "Invalid operator";
 }
 
 console.log(calculate(10, 5, "add")); // 15
