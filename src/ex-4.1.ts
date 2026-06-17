@@ -5,6 +5,9 @@ type User = {
 };
 
 function isAdult(user: User): boolean {
+  if (user.age === undefined) {
+    return false;
+  }
   return user.age >= 18;
 }
 
